@@ -1,3 +1,53 @@
+# Transmutations
+* Alchemancy Forge turns into Infusion Pedestal
+* Gold Ingot turns into Lead Ingot
+* Ender Pearl turns into Microspace Singularity
+* Microspace Singularity turns into Macrospace Singularity
+* Macrospace Singularity turns into Microspace Singularity
+* Wither Skeleton Skull turns into Skeleton Skull
+* Transmutating a Player Head will it the skin of the player determined by its Custom Name
+
+# Item Conversions
+During the Infusion process, certain items can be turned into other items when specific properties are present, or when infused with specific items.
+
+* Frosted turns Magma Blocks into Basalt
+* Musical turns Gold Blocks into Bells
+* Calcareous turns Bones into Bone Blocks
+* Calcareous turns Stone into Calcite
+* Ferrous turns String into Chains
+* Sweet turns any type of seeds into Cocoa Beans
+* Sturdy turns Stone into Deepslate
+* Gilded turns Blackstone into Gilded Blackstone
+* Gilded turns Melon Slices into Glistering Melon Slices
+* Glowing Aura turns Sweet Berries into Glow Berries
+* Gilded turns Apples into Golden Apples
+* Gilded turns Carrots into Golden Carrots
+* Infected turns Potatoes into Poisonous Potatoes
+* Sanitized turns Rotten Flesh into Leather
+* Burning turns Stone into Magma Blocks
+* Calcareous turns Water Buckets into Milk Buckets
+* Wet turns Dirt into Mud
+* Photosynthetic turns Sticks into Oak Saplings
+* Wet turns Magma Blocks into Obsidian
+* Undying turns Zombie and Skeleton Heads into Player Heads
+* Spiking turns Dripstone Blocks into Pointed Dripstone
+* Poisoned turns Potatoes into Poisonous Potatoes
+* Sanitized turns Poisonous Potatoes into Potatoes
+* Aquatic turns Stone into Prismarine
+* Glowing Aura turns Prismarine into Sea Lanterns
+* Glowing Aura turns Crimson Fungi into Shroomlight
+* Dripping turns Azaleas into Small Dripleaf
+* Soulbind turns Campfires into Soul Campfires
+* Soulbind turns Lanterns into Soul Lanterns
+* Soulbind turns Sand into Soul Sand
+* Soulbind turns Torches into Soul Torches
+* Mycellic turns any small flower into Spore Blossom
+* Burning turns Sticks into Torches
+* Warped turns Vines into Twisting Vines
+* Decaying turns Skeleton Skulls into Wither Skeleton Skulls
+* Infected turns Player Heads into Zombie Heads
+
+# Property Interactions
 During the Infusion process, certain properties may interact with each other, whether by canceling them out or creating a new one entirely. Some interactions require specific items to occur. Giving an item the Paradoxical property prevents Property Interactions from occurring. 
 
 A list of every property interaction can be found below.
