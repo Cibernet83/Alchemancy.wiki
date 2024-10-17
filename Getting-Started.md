@@ -12,4 +12,5 @@ Items are infused in a clockwise order starting from the front-facing side of th
 
 ## Properties
 Properties are attributes given to an item by infusing any other item into it with the Alchemancy Forge. Items can normally only have up to 4 properties at a time, but the limit varies for a select few items and can be increased with the Limit-Break property. Certain cosmetic properties, such as Tinted and Seethrough, do not count towards this limit. Only one of each property can be infused onto an item at a time.
+
 During the Infusion process, certain properties may interact with each other, whether by canceling them out or creating a new one entirely. A list of every property interaction can be found here. 
