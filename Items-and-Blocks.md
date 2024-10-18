@@ -1,5 +1,5 @@
-## Alchemical Substance
-Made by running Crimson Fungi through a Brewing Stand with Water Bottles as the potion base, Alchemical Substance bottles can be used to craft the Alchemancy Forge.
+## Alchemical Extract
+Made by running Crimson Fungi through a Brewing Stand with Water Bottles as the potion base, Alchemical Extract bottles can be used to craft the Alchemancy Forge.
 ## Alchemancy Forge
 Used alongside the Alchemancy Crystal to transmute and infuse items. See [Getting Started](https://github.com/Cibernet83/Alchemancy/wiki/Getting-Started) for more info.
 ## Alchemancy Crystal
