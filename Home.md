@@ -2,3 +2,6 @@
 Alchemancy is a mod that lets you customize any item by giving them properties from other items.
 
 ## Pages
+* **[Getting Started](https://github.com/Cibernet83/Alchemancy/wiki/Getting-Started)**
+* **[Alchemancy Forge Recipes](https://github.com/Cibernet83/Alchemancy/wiki/Alchemancy-Forge-Recipes)**
+* **[Properties](https://github.com/Cibernet83/Alchemancy/wiki/Properties)**
