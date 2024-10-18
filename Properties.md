@@ -45,115 +45,210 @@ Bounces the user back when right-clicking a block or when Activated. Bounces the
 ### Sticky
 Prevents the user from dropping the item. Completely negates knockback while grounded, but reduces Movement Speed and prevents the user from jumping when worn on feet. Sticks the user to ceilings when worn on head. Sticks the user to walls when worn on chest or legs.
 ### Slippery
-Causes the player to drop the item when attacking or on use. Reduces the player's friction when worn on feet. Makes the player trip when going down stairs when worn on feet.
+Causes the player to drop the item when attacking or on use. Reduces the player's friction when worn on feet. Makes the player trip while going downstairs when worn on feet.
 ### Buoyant
+Makes the user float in water while worn or held. Makes the dropped item or projectile float in water. 
 ### Lightweight
+Makes the dropped item or projectile fall slower.
 ### Heavy
+Makes the user fall faster when worn or held, playing a loud anvil sound when they hit the ground. Makes the dropped item or projectile fall faster.
 ### Anti-Grav
+Disables the user's gravity when worn or held. Disables the dropped item or projectile's gravity when worn or held.
 
 ### Mining
+Allows the item to break pickaxe-related blocks, starting at wooden tier if the item isn't already a tool.
 ### Chopping
+Allows the item to break axe-related blocks, starting at wooden tier if the item isn't already a tool. Gives the item the ability to strip logs and remove wax from copper.
 ### Digging
+Allows the item to break shovel-related blocks, starting at wooden tier if the item isn't already a tool. Gives the item the ability to make paths and put out campfires.
 ### Reaping
+Allows the item to break hoe-related blocks, starting at wooden tier if the item isn't already a tool. Gives the item the ability to till dirt.
 ### Shearing
+Allows the item to swiftly break leaves, cobwebs, and wool. Gives the item the ability to shear sheep.
 ### Slashing
+Allows the item to swiftly break bamboo and cobwebs. Performs a sweeping attack when attacking.
 ### Sharpshooting
+Allows the item to shoot arrows as if it were a bow.
 ### Shielding
+Reduces incoming damage by 50% while the item is being used. Plays a cool blocking animation on use.
 ### Firestarting
+Sets blocks on fire on use. Gives the item the ability to light candles.
 ### Scoping
+Zooms the player's camera in while crouching and held.
 ### Throwable
+Allows the item to be thrown as a projectile.
 ### Headwear
+Allows the item to be worn on the player's head.
 ### Saddled
+Lets the user ride other entities on use. Entities wearing a Saddled item may be mounted by any player.
 
 ### Crafty
+Opens the Crafting Menu when used.
 ### Smelting
+Smelts block and entity drops, but has limited uses. Smelting can be recharged by stacking furnace fuel over the item (same way you would fill up a bundle). Automatically refuels if the item has Hollow with furnace fuel inside it.
 ### Assembling
+Attempts to craft as many replicas of itself when held by using items in the player's inventory. The item stops crafting itself once it reaches its max stack size.
 ### Assimilating
+Automatically absorbs any items like it when low on durability, replenishing the item's durability in the process. The item can be manually given other items to absorb by stacking them over it. If Assembling is present, the item will be able to absorb ingredients used to craft itself inside of the player's inventory as long as they can all create a new item. (A Diamond Pickaxe would need to absorb 3 diamonds and 2 sticks at the same time to repair itself).
 ### Hollow
+Allows the item to store a single stack of any item. Items can be inserted by picking them up from the ground while held, or by stacking them over the Hollowed item. Items can be retrieved by right-clicking the item inside of the inventory, or by using the item. Properties that scan the player's inventory for materials (such as Assembling and Assimilating) can pull items out of Hollow items. Sets the item's max stack size to 1.
 ### Bucketing
+Allows the item to pick up and store liquids as if it were a bucket. Sets the item's max stack size to 1.
 ### Encapsulating
+Can store any block it breaks inside of itself (including its data). The stored block can then be placed back down by using the item. Can only store 1 block at a time.
 ### Capturing
+Can store a single entity inside of the item by using it on the target or when the item impacts the target as a projectile. The entity can then be released again when used, when Activated, or when the item impacts a block or an entity as a projectile.
 
 ### Dripping
+Causes Hollow, Bucketing, and Encapsulating to place down its contents when attacking with the item in hand or when taking damage while the item is worn.
 ### Edible
+Allows the item to be eaten, triggering all On Attack and On Activate effects onto the user.
 ### Jagged
+Deals damage according to the item's Attack buff to the attacker when taking damage and worn or used. Triggers the item's On Attack effects while doing so.
 ### Rooted
+Allows the item to be placed on top of dirt blocks, slowly replenishing its durability over time while rooted. May cause a variety of effects according to the item's Properties.
 ### Sensitive
+Triggers On Activate effects when an entity gets near the user. Goes on cooldown for 5 seconds after doing so.
 ### Interactable
+Allows the item to trigger On Activate effects when used on the target, or the user if no target is present.
 ### Mycellic
+Applies the item's On Attack effects on every entity in a 5-block radius when taking damage. Goes on cooldown for 20 seconds after doing so.
 ### Sporadic
+Randomly triggers the item's On Activate effects on the user when held or worn.
 ### Shattering
-
+Triggers On Attack and damages all entities in a 3-block radius and triggers On Activate on itself when the item or projectile is broken or destroyed.
 ### Levitating
+Causes the user to float upwards when worn or held. Causes the item or projectile to float upwards.
 ### Swift
+Increases the user's Movement Speed by 55% when worn on legs. Halves the item's use time.
 ### Poisonous
+Gives targets Poison for 5 seconds when attacking.
 ### Decaying
+Gives targets Wither II for 5 seconds when attacking. Causes the item to take damage every second its held or worn.
 ### Tipsy
+Gives targets Nausea II for 10 seconds when attacking. Gives the user Nausea II for 10 seconds when worn or held.
 ### Blinding
+Gives targets Blindness for 10 seconds when attacking. Gives the user Blindness for 10 seconds when worn on the head.
 ### Nocturnal
+Gives the user Night Vision for 15 seconds when worn on the head. Increases the user's Attack Damage by 40% while held when under direct moonlight.
 ### Aquatic
+Increases the user's Oxygen Bonus attribute by 2 when worn on the head, granting them an effect similar to Respiration II. Increases the user's Mining Speed while underwater by 200% when worn on chest or held in the main hand. Increases the User's Swim Speed by 55% when worn on legs. Increases the user's Walking Speed while underwater by 55% when worn on feet. Projectiles fly through water with the same speed they would outside of it.
 ### Leaping
+Increases the user's jump height when worn on legs or feet, increasing the height of each consecutive jump for up to 4 jumps in a row.
 ### Glowing Aura
+Gives targets Glowing for 30 seconds when attacking. Gives the user Glowing for 30 seconds when worn or held. Causes the dropped item or projectile to glow. 
 ### Ominous
+Gives targets Bad Omen for 60 seconds when attacking. Gives the user Bad Omen for 60 seconds when worn or held.
 
 ### Grappling
+Pulls targets towards the user when attacking or Activated.
 ### Spiking
+Pushes targets downwards when attacking or Activated.
 ### Sharp
+Increases the item's Attack Damage by 20%.
 ### Dense
+Increases the item's Attack Damage proportionally to the user's fall time, similar to a Mace. Damages all entities in a 1.5-block radius when landing proportional to the user's fall time.
 ### Gambling
+Attacks have a random chance of dealing double damage, normal damage, or damaging the user instead.
 ### Resized
+Visually changes the item's size according to the property's Size value. Increases the item's Attack Damage, but proportionally reduces its Attack Speed according to the property's Size value.
 
 ### Exploding
+Explodes the target when a critical hit lands or when Activated, greatly damaging the item or destroying it in the process.
 ### Wind Charged
+Creates a Wind Burst at the target's location when a critical hit lands or when Activated, greatly damaging the item or destroying it in the process.
 ### Smiting
+Spawns a Lightning Bolt at the target's location when a critical hit lands or when Activated, greatly damaging the item or destroying it in the process.
 
 ### Cozy
+Reduces the player's time frozen when worn.
 ### Waxed
+Prevents the user from taking fire damage, consuming one point off of the property's uses. After the property has been triggered 50 times, it gets removed from the item.
 ### Fire Resistant
+Prevents the dropped item from being destroyed by fire or lava damage. reduces the user's time on fire by 1 second every 0.5 seconds when worn.
 ### Blast Resistant
+Reduces damage taken from explosions by 50% when worn.
 ### Insulated
+Reduces damage taken from Electric attacks by 25% when worn.
 ### Warding
+Reduces all incoming damage by 15% when worn or used.
 ### Eternal
+Prevents the item from despawning when dropped.
 
 ### Soulbind
+Can be used to create multiple other properties. Has a random chance of removing itself while in the player's inventory, with an even smaller chance of damaging the player when doing so.
 ### Loyal
+The item starts following the thrower around when dropped. Arrows return to the user after hitting the ground.
 
 ### Nonlethal
+Prevents the item from dealing damage.
 ### Mending
+Attacks heal the target instead of damaging them.
 ### Undead
+Causes the item to gain durability points when it takes damage, breaking once the item gets fully repaired.
 ### Undying
+Restores 60% of the item's durability before breaking, removing the property in the process.
 
 ### Infected
+Slowly spreads itself onto other items in the player's inventory. Has a random chance to turn into Dead.
 ### Dead
+Disables most of the item's base attributes. Effects given by properties remain unaffected.
 ### Sanitized
+Prevents the item from becoming Infected.
 
 ### Sweet
+Increases the item's saturation value if it can be eaten. Animals and insects follow the user around when held or worn.
 ### Scary
+Prevents Endermen from targeting the user when worn on the head. Scares away Animals, Villagers, Insects, and Endermen when worn or held.
 ### Seeded
+Attacks spread Seeded onto the target's armor when held. Chickens become hostile towards entities wearing Seeded armor. Attracts chickens while held.
 
 ### Conductive
+Deals Area of Effect Electric damage when hit by an Electric attack while worn or equipped.
 ### Wise
+Doubles experience yields from blocks and entities.
 ### Experienced
+has a 30% chance of granting the user experience when the item takes damage. Drops experience proportional to a portion of the item's remaining durability when destroyed.
 ### Ender
+Randomly teleports the user to a random position when entering water. Teleports the target to a random position when Activated. Teleports the thrower to the position of the projectile when it hits a block or an entity.
 ### Sculking
+Mobs killed by a player holding Sculking will create a Sculk Charge instead of dropping experience.
 ### Loose
+Prevents the item from being worn. Blocks will fall like sand when placed for the first time.
 ### Sparking
+Creates fire at the user's position when the user lands, is hit by a physical attack, or when the item or projectile is destroyed.
 ### Extended
+Increases the user's Block and Entity Interaction Range by 2 blocks when held in the main hand. Increases the user's Step Height by 0.5 blocks when worn on feet. Doubles the item's use duration. Doubles the Flight Duration for Firework Rockets.
 ### Calcareous
+Removes the target's potion effects when activated. Reduces the user's Fall Damage by 50% when worn on legs.
 ### Musical
+Makes the item play a musical note when used, the note's pitch is determined by the user's looking pitch, and the instrument used is determined by the item being used. Makes the user play a musical note when moving on the ground and worn on feet, the note's pitch is determined by the user's horizontal movement speed, and the instrument used is determined by the block they're standing on.
 ### Targeted
+Causes all projectiles in a 12-block radius to home in on the user when worn or held.
 
 ### Dirty
+It's dirt.
 ### Awkward
+Can be used to create multiple other Properties related to Potion Effects. See [Property Interactions](https://github.com/Cibernet83/Alchemancy/wiki/Alchemancy-Forge-Recipes#property-interactions)
 ### Warped
+"Warps" every other Property infused onto the item before consuming itself, turning them into an opposite, or related, Property.
 
 ### Revealing
+Shows the Properties the item can give. Shows the Properties every item can give when worn on the head.
 ### Scrambled
+Obfuscates the item's tooltip.
 ### Concealed
+Prevents the item from rendering outside of the GUI.
 ### Disguised
+Mimics the appearance of any other item. To set a disguise you must shift right-click the item while holding the item you want to mimic in the offhand.
 ### Seethrough
+Makes the item transparent. Does not count towards the Property Limit.
 ### Tinted
+Tints the item with a specific color. Colors can be mixed by infusing multiple items with Tinted. Does not count towards the Property Limit.
 
 ### Awakened
+Causes all of the item's Dormant Properties (Properties the item can give when infused) to become active.
 ### Paradoxical
+Prevents an item from triggering Property Interactions.
 ### Limit-Break
+Increases the item's Property Limit by 1. Does not count towards the Property Limit.
