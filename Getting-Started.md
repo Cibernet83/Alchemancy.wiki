@@ -7,7 +7,7 @@ The Alchemancy Forge then needs to be placed down and right-clicked, creating an
 Transmutation is the process of using a single item with the Alchemancy Forge to turn it into a different item. To do so, you must place your item on the Alchemancy Forge, and then right-clicking the Alchemancy Crystal to transmute your item. 
 
 ### Infusion
-Infusion is the process of combining a set of items into a single other item. To do so, one must first obtain Infusion Pedestals by transmuting an Alchemancy Forge. Infusion Pedestals can then be placed around the forge, each one being capable of holding a single stack of any item. When an item is placed on the forge and the Alchemancy Crystal is used, a single item for each pedestal will be consumed if possible, infusing them into the center item by granting them a set of properties or turning it into a different item.
+Infusion is the process of combining a set of items into a single other item. To do so, one must first obtain Infusion Pedestals by transmuting any log. Infusion Pedestals can then be placed around the forge, each one being capable of holding a single stack of any item. When an item is placed on the forge and the Alchemancy Crystal is used, a single item for each pedestal will be consumed if possible, infusing them into the center item by granting them a set of properties or turning it into a different item.
 
 Items are infused in a clockwise order starting from the front-facing side of the forge, taking this into account will allow you to have more control over how certain items and properties interact within the forge.
 
