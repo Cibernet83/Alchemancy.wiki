@@ -5,7 +5,7 @@ Used alongside the Alchemancy Crystal to transmute and infuse items. See [Gettin
 ## Alchemancy Crystal
 A block obtained by right-clicking the Alchemancy Forge when one isn't present. It can be right-clicked to initiate Alchemancy Forge recipes. Right-clicking it with a dye will cause the Crystal to change texture, if the dye has either Tinted or Seethrough, it will tint it with the corresponding color.
 ## Infusion Pedestal
-Obtained by Transmuting an Alchemancy Forge. The Infusion Pedestal can be placed next to an Alchemancy Forge to perform Item Infusion.
+Obtained by Transmuting any log. The Infusion Pedestal can be placed next to an Alchemancy Forge to perform Item Infusion.
 ## Lead Ingot
 Obtained by Transmuting a Gold Ingot. Lead is immune to infusions and can be used to remove the Properties off of an item by infusing it into the item.
 ## Lead Tools and Armor
