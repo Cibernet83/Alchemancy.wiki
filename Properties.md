@@ -184,7 +184,7 @@ Can be used to create multiple other properties. Has a random chance of removing
 ### Loyal
 The item starts following the thrower around when dropped. Arrows return to the user after hitting the ground.
 ### Energy Sapper
-Has a 10% chance of every tick when held or worn to consume player hunger to repair the item. Attacks consume a portion of the target's hunger.
+Has a 1% chance of every tick when held or worn to consume player hunger to repair the item. Attacks consume a portion of the target's hunger.
 ### Phasing
 Projectiles with this property can phase through blocks. The item phases through blocks when dropped. Caution is recommended when applying this property to an item.
 
