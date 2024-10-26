@@ -92,11 +92,13 @@ The following interactions require an item present in the Infusion process to oc
 ## Interaction-exclusive Properties
 The following properties can only be obtained through the following recipes:
 
-* Assimilating can be obtained with a Grindstone and the Sticky and Targeted properties
-* Capturing can be obtained with the Encapsulating and Soulbind properties
-* Loyal can be obtained with a Prismarine Shard and the Soulbind property
-* Nocturnal can be obtained with a Golden Carrot and the Awkward property
-* Sanitized can be obtained with the Waxed and Awkward properties
-* Scrambled can be obtained with the Blinding and Wise properties
-* Shocking can be obtained with the Energized and Conductive properties
-* Tipsy can be obtained with the Poisonous and Awkward properties
+* Assimilating can be obtained from a Grindstone and the Sticky and Targeted properties
+* Capturing can be obtained from the Encapsulating and Soulbind properties
+* Energy Sapper can be obtained from the Edible and Soulbind properties
+* Loyal can be obtained from a Prismarine Shard and the Soulbind property
+* Nocturnal can be obtained from a Golden Carrot and the Awkward property
+* Phasing can be obtained from the Anti-grav and Soulbind properties
+* Sanitized can be obtained from the Waxed and Awkward properties
+* Scrambled can be obtained from the Blinding and Wise properties
+* Shocking can be obtained from the Energized and Conductive properties
+* Tipsy can be obtained from the Poisonous and Awkward properties
