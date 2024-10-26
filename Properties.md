@@ -111,6 +111,8 @@ Allows the item to be placed on top of dirt blocks, slowly replenishing its dura
 Triggers On Activate effects when an entity gets near the user. Goes on cooldown for 5 seconds after doing so.
 ### Interactable
 Allows the item to trigger On Activate effects when used on the target, or the user if no target is present.
+### Toggleable
+Allows the user to toggle the item's properties by using it or by right-clicking the item in the inventory.
 ### Mycellic
 Applies the item's On Attack effects on every entity in a 5-block radius when taking damage. Goes on cooldown for 20 seconds after doing so.
 ### Sporadic
@@ -150,6 +152,8 @@ Increases the item's Attack Damage by 20%.
 Increases the item's Attack Damage proportionally to the user's fall time, similar to a Mace. Damages all entities in a 1.5-block radius when landing proportional to the user's fall time.
 ### Gambling
 Attacks have a random chance of dealing double damage, normal damage, or damaging the user instead.
+### Arcane
+Attacks deal indirect magic damage instead of melee damage, making them bypass armor.
 ### Resized
 Visually changes the item's size according to the property's Size value. Increases the item's Attack Damage, but proportionally reduces its Attack Speed according to the property's Size value.
 
@@ -179,6 +183,10 @@ Prevents the item from despawning when dropped.
 Can be used to create multiple other properties. Has a random chance of removing itself while in the player's inventory, with an even smaller chance of damaging the player when doing so.
 ### Loyal
 The item starts following the thrower around when dropped. Arrows return to the user after hitting the ground.
+### Energy Sapper
+Has a 10% chance of every tick when held or worn to consume player hunger to repair the item. Attacks consume a portion of the target's hunger.
+### Phasing
+Projectiles with this property can phase through blocks. The item phases through blocks when dropped. Caution is recommended when applying this property to an item.
 
 ### Nonlethal
 Prevents the item from dealing damage.
@@ -226,6 +234,11 @@ Makes the item play a musical note when used, the note's pitch is determined by 
 ### Targeted
 Causes all projectiles in a 12-block radius to home in on the user when worn or held.
 
+### Glowing Aura
+Causes the user to place down Glowing Orbs when the block light level is 7 or lower. This property's effects are active from anywhere in the player's inventory.
+### Phase Stepping
+Allows the user to phase through blocks. This property's effects are active from anywhere in the player's inventory. Aerial traversal methods are highly recommended when using this property
+
 ### Dirty
 It's dirt.
 ### Awkward
@@ -233,8 +246,10 @@ Can be used to create multiple other Properties related to Potion Effects. See [
 ### Warped
 "Warps" every other Property infused onto the item before consuming itself, turning them into an opposite, or related, Property.
 
+### Revealed
+Shows the Properties the item can give in the item's tooltip.
 ### Revealing
-Shows the Properties the item can give. Shows the Properties every item can give when worn on the head.
+Shows the Properties every item can give when worn on the head.
 ### Scrambled
 Obfuscates the item's tooltip.
 ### Concealed
