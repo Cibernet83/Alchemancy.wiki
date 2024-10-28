@@ -37,6 +37,8 @@ Increases the item's Looting and Fortune levels by 1. Villagers and Pillagers fo
 Increases the user's armor points by 3 and their Armor Toughness by 1 when equipped.
 ### Pristine
 Prevents the item from taking durability damage for 100 uses. 
+### Hellbent
+Attacks always trigger critical hit effects. Increases mining speed for every block of the same type mined, buff goes away when a different type of block is mined or if a Hellbent item is no longer held.
 
 ### Energized
 Increases the user's Attack, Mining, and Movement speed by 35% when equipped or held after being hit by an Electric attack. The buff decays over time and completely goes away after 1 minute.
@@ -123,6 +125,8 @@ Triggers On Attack and damages all entities in a 3-block radius and triggers On 
 Causes the user to float upwards when worn or held. Causes the item or projectile to float upwards.
 ### Swift
 Increases the user's Movement Speed by 55% when worn on legs. Halves the item's use time.
+### Sluggish
+Reduces the user's movent speed by 55% when worn. Reduces attack speed by 55% when held. Attacks apply Slowness II for 10 seconds. Doubles the item's use duration.
 ### Poisonous
 Gives targets Poison for 5 seconds when attacking.
 ### Decaying
@@ -148,6 +152,8 @@ Pulls targets towards the user when attacking or Activated.
 Pushes targets downwards when attacking or Activated.
 ### Sharp
 Increases the item's Attack Damage by 20%.
+### Weak
+Attacks deal 50% less damage while held. Armor is reduced by 1 point when worn. Damage received is increased by 20% when worn. 
 ### Dense
 Increases the item's Attack Damage proportionally to the user's fall time, similar to a Mace. Damages all entities in a 1.5-block radius when landing proportional to the user's fall time.
 ### Gambling
@@ -183,6 +189,10 @@ Prevents the item from despawning when dropped.
 Can be used to create multiple other properties. Has a random chance of removing itself while in the player's inventory, with an even smaller chance of damaging the player when doing so.
 ### Loyal
 The item starts following the thrower around when dropped. Arrows return to the user after hitting the ground.
+### Vengeful
+Deals 85% more damage to the entity that last attacked the user while holding the weapon. Deals 35% less damage to every other target.
+### Vampiric
+Attacks heal the user for 20% of the damage dealt. Has a 2% chance of every tick that the item is worn or held to consume the item's durability when under broad daylight, with a 10% chance of setting the user on fire for 4 seconds instead.
 ### Energy Sapper
 Has a 1% chance of every tick when held or worn to consume player hunger to repair the item. Attacks consume a portion of the target's hunger.
 ### Phasing
@@ -234,10 +244,16 @@ Makes the item play a musical note when used, the note's pitch is determined by 
 ### Targeted
 Causes all projectiles in a 12-block radius to home in on the user when worn or held.
 
+### Auxiliary
+Property effects that happen On Tick, On Attack, On Kill, and On Death trigger from anywhere in the user's inventory as if they were holding the item. This property is exclusive to rings.
 ### Glowing Aura
-Causes the user to place down Glowing Orbs when the block light level is 7 or lower. This property's effects are active from anywhere in the player's inventory.
+Causes the user to place down Glowing Orbs when the block light level is 7 or lower while held or equipped.
 ### Phase Stepping
-Allows the user to phase through blocks. This property's effects are active from anywhere in the player's inventory. Aerial traversal methods are highly recommended when using this property
+Allows the user to phase through blocks while held or equipped. Aerial traversal methods are highly recommended when using this property
+### Death Ward
+Saves the user from dying while held or equipped at the cost of 500 durability points or the item.
+### Friendly
+Attacks do not affect animals, villagers, or other players when held.
 
 ### Dirty
 It's dirt.
