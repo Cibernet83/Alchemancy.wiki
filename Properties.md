@@ -117,12 +117,15 @@ Triggers On Activate effects when an entity gets near the user. Goes on cooldown
 Allows the item to trigger On Activate effects when used on the target, or the user if no target is present.
 ### Toggleable
 Allows the user to toggle the item's properties by using it or by right-clicking the item in the inventory.
+### Ticking
+Triggers the item's On Activate effects 10 seconds after the item has been picked up or activated. Applying Interactable causes the timer to loop.
 ### Mycellic
 Applies the item's On Attack effects on every entity in a 5-block radius when taking damage. Goes on cooldown for 20 seconds after doing so.
 ### Sporadic
 Randomly triggers the item's On Activate effects on the user when held or worn.
 ### Shattering
 Triggers On Attack and damages all entities in a 3-block radius and triggers On Activate on itself when the item or projectile is broken or destroyed.
+
 ### Levitating
 Causes the user to float upwards when worn or held. Causes the item or projectile to float upwards.
 ### Swift
