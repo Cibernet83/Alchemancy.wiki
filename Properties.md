@@ -83,6 +83,8 @@ Allows the item to be thrown as a projectile.
 Allows the item to be worn on the player's head.
 ### Saddled
 Lets the user ride other entities on use. Entities wearing a Saddled item may be mounted by any player.
+### Glider
+Allows the user to glide while worn on the chest if the item's durability is above 0.
 
 ### Crafty
 Opens the Crafting Menu when used.
