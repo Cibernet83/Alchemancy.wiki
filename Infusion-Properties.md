@@ -39,6 +39,8 @@ Increases the user's armor points by 3 and their Armor Toughness by 1 when equip
 Prevents the item from taking durability damage for 100 uses. 
 ### Hellbent
 Attacks always trigger critical hit effects. Increases mining speed for every block of the same type mined, buff goes away when a different type of block is mined or if a Hellbent item is no longer held.
+### Depth Dweller
+Increases the user's mining speed when held and their movement speed when worn on legs or feet relative to how low down the user is in the world starting at Y=10, with a maximum increase of 50%. The effect is always maxed out and increased while the user is in The Nether.
 
 ### Energized
 Increases the user's Attack, Mining, and Movement speed by 35% when equipped or held after being hit by an Electric attack. The buff decays over time and completely goes away after 1 minute.
@@ -75,10 +77,14 @@ Allows the item to shoot arrows as if it were a bow.
 Reduces incoming damage by 50% while the item is being used. Plays a cool blocking animation on use.
 ### Firestarting
 Sets blocks on fire on use. Gives the item the ability to light candles.
+### Brushing
+Allows the item to brush off blocks and mobs as if it were a Brush.
 ### Scoping
 Zooms the player's camera in while crouching and held.
 ### Throwable
 Allows the item to be thrown as a projectile.
+### Wayfinding
+Rotates the item to point towards the user's spawn point, the exit portal in The End, or the place the user entered the dimension from. The item can be right-clicked on a Lodestone or Player to have it point in their direction.
 ### Headwear
 Allows the item to be worn on the player's head.
 ### Saddled
@@ -105,6 +111,8 @@ Can store a single entity inside of the item by using it on the target or when t
 
 ### Dripping
 Causes Hollow, Bucketing, and Encapsulating to place down its contents when attacking with the item in hand or when taking damage while the item is worn.
+### Absorbent
+Attempts to consume any items in the user's inventory that can be used to repair itself while held or worn. Immediately picks up items on the ground while held or worn. Picks up whatever liquid the user is inside of when held or worn if the item has Bucketing and is not already carrying a liquid.
 ### Edible
 Allows the item to be eaten, triggering all On Attack and On Activate effects onto the user.
 ### Jagged
@@ -120,7 +128,7 @@ Allows the user to toggle the item's properties by using it or by right-clicking
 ### Ticking
 Triggers the item's On Activate effects 10 seconds after the item has been picked up or activated. Applying Interactable causes the timer to loop.
 ### Mycellic
-Applies the item's On Attack effects on every entity in a 5-block radius when taking damage. Goes on cooldown for 20 seconds after doing so.
+Applies the item's Activation effects on every entity in a 5-block radius when taking damage or activated. Goes on cooldown for 20 seconds after doing so.
 ### Sporadic
 Randomly triggers the item's On Activate effects on the user when held or worn.
 ### Shattering
@@ -202,11 +210,17 @@ Attacks heal the user for 20% of the damage dealt. Has a 2% chance of every tick
 Has a 1% chance of every tick when held or worn to consume player hunger to repair the item. Attacks consume a portion of the target's hunger.
 ### Phasing
 Projectiles with this property can phase through blocks. The item phases through blocks when dropped. Caution is recommended when applying this property to an item.
+### Spirit Bond
+When held or worn, the item is repaired whenever the user is healed for 10 times the amount of health recovered. When held or worn, the item takes durability damage equal to the amount of damage the user receives.
+### Relentless 
+The item has a chance of not consuming durability relative to how much damage the user has taken. When worn or held, the user takes up to 50% less damage relative to how much damage the user has taken.
 
 ### Nonlethal
 Prevents the item from dealing damage.
 ### Mending
 Attacks heal the target instead of damaging them.
+## Flourish
+When worn or held, the user gains 10% additional healing rounded up.
 ### Undead
 Causes the item to gain durability points when it takes damage, breaking once the item gets fully repaired.
 ### Undying
@@ -228,6 +242,8 @@ Attacks spread Seeded onto the target's armor when held. Chickens become hostile
 
 ### Conductive
 Deals Area of Effect Electric damage when hit by an Electric attack while worn or equipped.
+### Clueless?
+Resets the item's Property data on pickup, consuming the property in the process. Does not Affect Tinted or Resized.
 ### Wise
 Doubles experience yields from blocks and entities.
 ### Experienced
@@ -248,17 +264,23 @@ Removes the target's potion effects when activated. Reduces the user's Fall Dama
 Makes the item play a musical note when used, the note's pitch is determined by the user's looking pitch, and the instrument used is determined by the item being used. Makes the user play a musical note when moving on the ground and worn on feet, the note's pitch is determined by the user's horizontal movement speed, and the instrument used is determined by the block they're standing on.
 ### Targeted
 Causes all projectiles in a 12-block radius to home in on the user when worn or held.
+### Repelled
+Repels the user while held or worn, or dropped item from EVERY entity in an 8-block radius.
 
 ### Auxiliary
 Property effects that happen On Tick, On Attack, On Kill, and On Death trigger from anywhere in the user's inventory as if they were holding the item. This property is exclusive to rings.
 ### Glowing Aura
 Causes the user to place down Glowing Orbs when the block light level is 7 or lower while held or equipped.
-### Phase Stepping
+### Phase Step
 Allows the user to phase through blocks while held or equipped. Aerial traversal methods are highly recommended when using this property
 ### Death Ward
 Saves the user from dying while held or equipped at the cost of 500 durability points or the item.
 ### Friendly
 Attacks do not affect animals, villagers, or other players when held.
+### Wayward Warp
+Allows the item to bind to a Lodestone or Player by right-clicking. After bound, the item can be used or activated to teleport to the target location or player, as long as the user is in the same dimension as the target destination, consuming 10 durability points or the item itself.
+### Rocket-Powered
+Propels the user forwards while being used, consuming 2 durability points or the item itself every second.
 
 ### Dirty
 It's dirt.
@@ -274,13 +296,15 @@ Shows the Properties every item can give when worn on the head.
 ### Scrambled
 Obfuscates the item's tooltip.
 ### Concealed
-Prevents the item from rendering outside of the GUI.
+Prevents the item from rendering outside of the GUI. Does not count towards the Property Limit.
 ### Disguised
-Mimics the appearance of any other item. To set a disguise you must shift right-click the item while holding the item you want to mimic in the offhand.
+Mimics the appearance of any other item. To set a disguise you must shift right-click the item while holding the item you want to mimic in the offhand. Does not count towards the Property Limit.
 ### Seethrough
 Makes the item transparent. Does not count towards the Property Limit.
 ### Tinted
 Tints the item with a specific color. Colors can be mixed by infusing multiple items with Tinted. Does not count towards the Property Limit.
+### Flattened
+Causes the item to render flat. Allows the item to be placed on a flat surface by right-clicking. Does not count towards the Property Limit.
 
 ### Awakened
 Causes all of the item's Dormant Properties (Properties the item can give when infused) to become active.
