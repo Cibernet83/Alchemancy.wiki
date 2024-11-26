@@ -219,7 +219,7 @@ The item has a chance of not consuming durability relative to how much damage th
 Prevents the item from dealing damage.
 ### Mending
 Attacks heal the target instead of damaging them.
-## Flourish
+### Flourish
 When worn or held, the user gains 10% additional healing rounded up.
 ### Undead
 Causes the item to gain durability points when it takes damage, breaking once the item gets fully repaired.
