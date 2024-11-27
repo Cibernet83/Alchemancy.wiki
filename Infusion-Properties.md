@@ -127,8 +127,8 @@ Allows the item to trigger On Activate effects when used on the target, or the u
 Allows the user to toggle the item's properties by using it or by right-clicking the item in the inventory.
 ### Ticking
 Triggers the item's On Activate effects 10 seconds after the item has been picked up or activated. Applying Interactable causes the timer to loop.
-### Mycellic
-Applies the item's Activation effects on every entity in a 5-block radius when taking damage or activated. Goes on cooldown for 20 seconds after doing so.
+### Fungal
+Applies the item's Activation effects on every entity in a 4-block radius when taking damage or activated. Goes on cooldown for 20 seconds after doing so.
 ### Sporadic
 Randomly triggers the item's On Activate effects on the user when held or worn.
 ### Shattering
