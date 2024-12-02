@@ -197,6 +197,14 @@ Reduces damage taken from Electric attacks by 25% when worn.
 Reduces all incoming damage by 15% when worn or used.
 ### Eternal
 Prevents the item from despawning when dropped.
+### Muffled
+Lowers the volume of most sounds the user emits by 25% for each armor piece with this property equipped. Suppresses certain Sculk vibrations emitted by the player according to the equipment slot the item is in.
+- Main Hand: Block Placed, Item Started Using, Item Finished Using, Entity Action, Shearing, Projectile Shot
+- Offhand: Block Placed, Item Started Using, Item Finished Using, Entity Action, Shearing
+- Helmet: Eating, Drinking
+- Chestplate: Taking Damage, Dying, Gliding, Teleporting
+- Leggings: Taking Damage, Dying, Splashing, Swimming, Teleporting
+- Boots: Stepping, Hitting The Ground, Splashing
 
 ### Soulbind
 Can be used to create multiple other properties. Has a random chance of removing itself while in the player's inventory, with an even smaller chance of damaging the player when doing so.
@@ -214,6 +222,8 @@ Projectiles with this property can phase through blocks. The item phases through
 When held or worn, the item is repaired whenever the user is healed for 10 times the amount of health recovered. When held or worn, the item takes durability damage equal to the amount of damage the user receives.
 ### Relentless 
 The item has a chance of not consuming durability relative to how much damage the user has taken. When worn or held, the user takes up to 50% less damage relative to how much damage the user has taken.
+### Light-Seeking
+Projectiles and dropped items with this property will home in on entities within a 24-block radius that are set on fire or have the Glowing effect.
 
 ### Nonlethal
 Prevents the item from dealing damage.
