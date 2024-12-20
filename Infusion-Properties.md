@@ -101,7 +101,7 @@ Attempts to craft as many replicas of itself when held by using items in the pla
 ### Assimilating
 Automatically absorbs any items like it when low on durability, replenishing the item's durability in the process. The item can be manually given other items to absorb by stacking them over it. If Assembling is present, the item will be able to absorb ingredients used to craft itself inside of the player's inventory as long as they can all create a new item. (A Diamond Pickaxe would need to absorb 3 diamonds and 2 sticks at the same time to repair itself).
 ### Hollow
-Allows the item to store a single stack of any item. Items can be inserted by picking them up from the ground while held, or by stacking them over the Hollowed item. Items can be retrieved by right-clicking the item inside of the inventory, or by using the item. Properties that scan the player's inventory for materials (such as Assembling and Assimilating) can pull items out of Hollow items. Sets the item's max stack size to 1.
+Allows the item to store a single stack of any item. Items can be inserted by picking them up from the ground while held, or by stacking them over the Hollowed item. Items can be retrieved by right-clicking the item inside of the inventory, or by using the item. Properties that scan the player's inventory for materials (such as Assembling and Assimilating) can pull items out of Hollow items. When dispensed, the item's contents are dropped before the item itself. Sets the item's max stack size to 1.
 ### Bucketing
 Allows the item to pick up and store liquids as if it were a bucket when used or dispensed. Sets the item's max stack size to 1.
 ### Encapsulating
