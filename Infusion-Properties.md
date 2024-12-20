@@ -43,11 +43,11 @@ Attacks always trigger critical hit effects. Increases mining speed for every bl
 Increases the user's mining speed when held and their movement speed when worn on legs or feet relative to how low down the user is in the world starting at Y=10, with a maximum increase of 50%. The effect is always maxed out and increased while the user is in The Nether.
 
 ### Energized
-Increases the user's Attack, Mining, and Movement speed by 35% when equipped or held after being hit by an Electric attack. The buff decays over time and completely goes away after 1 minute.
+Increases the user's Attack, Mining, and Movement speed by 35% when equipped or held after being hit by an Electric attack. The buff decays over time and completely goes away after 1 minute. If the user is wearing an item in the feet slot with the Energized buff active, they will give any blocks they step on a Redstone signal for 10 ticks. When the item impacts a block as a projectile, it gives it a Redstone signal for 10 ticks. If Interactable is also present in the item, the user can use it on blocks to provide them with a Redstone signal for 10 ticks.
 ### Bouncy
 Bounces the user back when right-clicking a block or when Activated. Bounces the user away from the damage source when taking damage. Bounces the target back when dealing damage. Bounces the user upwards instead of taking fall damage worn on feet.
 ### Sticky
-Prevents the user from dropping the item. Completely negates knockback while grounded, but reduces Movement Speed and prevents the user from jumping when worn on feet. Sticks the user to ceilings when worn on head. Sticks the user to walls when worn on chest or legs.
+Prevents the user from dropping the item. Prevents the item from being dropped by Dispensers. Completely negates knockback while grounded, but reduces Movement Speed and prevents the user from jumping when worn on feet. Sticks the user to ceilings when worn on head. Sticks the user to walls when worn on chest or legs.
 ### Slippery
 Causes the player to drop the item when attacking or on use. Reduces the player's friction when worn on feet. Makes the player trip while going downstairs when worn on feet.
 ### Buoyant
@@ -68,7 +68,7 @@ Allows the item to break shovel-related blocks, starting at wooden tier if the i
 ### Reaping
 Allows the item to break hoe-related blocks, starting at wooden tier if the item isn't already a tool. Gives the item the ability to till dirt.
 ### Shearing
-Allows the item to swiftly break leaves, cobwebs, and wool. Gives the item the ability to shear sheep.
+Allows the item to swiftly break leaves, cobwebs, and wool. Gives the item the ability to shear sheep on use or when dispensed.
 ### Slashing
 Allows the item to swiftly break bamboo and cobwebs. Performs a sweeping attack when attacking.
 ### Sharpshooting
@@ -76,17 +76,17 @@ Allows the item to shoot arrows as if it were a bow.
 ### Shielding
 Reduces incoming damage by 50% while the item is being used. Plays a cool blocking animation on use.
 ### Firestarting
-Sets blocks on fire on use. Gives the item the ability to light candles.
+Sets blocks on fire when used or dispensed. Gives the item the ability to light candles.
 ### Brushing
-Allows the item to brush off blocks and mobs as if it were a Brush.
+Allows the item to brush off blocks and mobs as if it were a Brush when used or dispensed.
 ### Scoping
 Zooms the player's camera in while crouching and held.
 ### Throwable
-Allows the item to be thrown as a projectile.
+Allows the item to be thrown as a projectile when used or dispensed.
 ### Wayfinding
 Rotates the item to point towards the user's spawn point, the exit portal in The End, or the place the user entered the dimension from. The item can be right-clicked on a Lodestone or Player to have it point in their direction.
 ### Headwear
-Allows the item to be worn on the player's head.
+Allows the item to be worn on the player's head. When dispensed, the item is equipped on the head slot of a single entity in front of the dispenser.
 ### Saddled
 Lets the user ride other entities on use. Entities wearing a Saddled item may be mounted by any player.
 ### Glider
@@ -103,11 +103,11 @@ Automatically absorbs any items like it when low on durability, replenishing the
 ### Hollow
 Allows the item to store a single stack of any item. Items can be inserted by picking them up from the ground while held, or by stacking them over the Hollowed item. Items can be retrieved by right-clicking the item inside of the inventory, or by using the item. Properties that scan the player's inventory for materials (such as Assembling and Assimilating) can pull items out of Hollow items. Sets the item's max stack size to 1.
 ### Bucketing
-Allows the item to pick up and store liquids as if it were a bucket. Sets the item's max stack size to 1.
+Allows the item to pick up and store liquids as if it were a bucket when used or dispensed. Sets the item's max stack size to 1.
 ### Encapsulating
-Can store any block it breaks inside of itself (including its data). The stored block can then be placed back down by using the item. Can only store 1 block at a time.
+Can store any block inside of itself (including its data) when used or dispensed. The stored block can then be placed back down by using or dispensing the item. Can only store 1 block at a time.
 ### Capturing
-Can store a single entity inside of the item by using it on the target or when the item impacts the target as a projectile. The entity can then be released again when used, when Activated, or when the item impacts a block or an entity as a projectile.
+Can store a single entity inside of the item by using it on the target, when the item impacts the target as a projectile, or when whe item is dispensed with a target in front of the dispenser. The entity can then be released again when used, Activated, dispensed, or when the item impacts a block or an entity as a projectile.
 
 ### Dripping
 Causes Hollow, Bucketing, and Encapsulating to place down its contents when attacking with the item in hand or when taking damage while the item is worn.
@@ -122,7 +122,7 @@ Allows the item to be placed on top of dirt blocks, slowly replenishing its dura
 ### Sensitive
 Triggers On Activate effects when an entity gets near the user. Goes on cooldown for 5 seconds after doing so.
 ### Interactable
-Allows the item to trigger On Activate effects when used on the target, or the user if no target is present.
+Allows the item to trigger On Activate effects when used on the target, or the user if no target is present. When dispensed, the item triggers On Activate effects on an entity in front of the Dispenser.
 ### Toggleable
 Allows the user to toggle the item's properties by using it or by right-clicking the item in the inventory.
 ### Ticking
