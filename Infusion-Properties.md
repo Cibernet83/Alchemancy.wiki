@@ -322,3 +322,5 @@ Causes all of the item's Dormant Properties (Properties the item can give when i
 Prevents an item from triggering Property Interactions.
 ### Limit-Break
 Increases the item's Property Limit by 1. Does not count towards the Property Limit.
+### Quantum Bind
+Prevents the item from leaving the slot it's in. Prevents the item from being dropped by the player.
