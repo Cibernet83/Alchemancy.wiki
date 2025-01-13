@@ -325,6 +325,8 @@ Increases the item's Property Limit by 1. Does not count towards the Property Li
 ### Quantum Bind
 Prevents the item from leaving the slot it's in. Prevents the item from being dropped by the player.
 
+### Enchanting
+Doubles the item's Enchantability value or sets it to 20, whichever is higher. Items with this Property will always cost 1 experience level to repair at an Anvil.
 ### Dexterous
 Negates the movement speed penalty from using items while worn or held.
 ### Flimsy
