@@ -38,12 +38,12 @@ Increases the user's armor points by 3 and their Armor Toughness by 1 when equip
 ### Pristine
 Prevents the item from taking durability damage for 100 uses. 
 ### Hellbent
-Attacks always trigger critical hit effects. Increases mining speed for every block of the same type mined, buff goes away when a different type of block is mined or if a Hellbent item is no longer held.
+Attacks always trigger critical hit effects. Projectiles trigger critical hit effects when they hit an entity. Increases mining speed for every block of the same type mined, buff goes away when a different type of block is mined or if a Hellbent item is no longer held.
 ### Depth Dweller
 Increases the user's mining speed when held and their movement speed when worn on legs or feet relative to how low down the user is in the world starting at Y=10, with a maximum increase of 50%. The effect is always maxed out and increased while the user is in The Nether.
 
 ### Energized
-Increases the user's Attack, Mining, and Movement speed by 35% when equipped or held after being hit by an Electric attack. The buff decays over time and completely goes away after 1 minute. If the user is wearing an item in the feet slot with the Energized buff active, they will give any blocks they step on a Redstone signal for 10 ticks. When the item impacts a block as a projectile, it gives it a Redstone signal for 10 ticks. If Interactable is also present in the item, the user can use it on blocks to provide them with a Redstone signal for 10 ticks.
+Increases the user's Attack, Mining, and Movement speed by 35% when equipped or held after being hit by an Electric attack. The buff decays over time and completely goes away after 1 minute. If the user is wearing an item in the feet slot with the Energized buff active, they will give any blocks they step on a Redstone signal for 10 ticks. When the item impacts a block as a projectile, it gives it a Redstone signal for 10 ticks. If Interactable is also present in the item, the user can use it on blocks to provide them with a Redstone signal for 10 ticks. If the item is activated while Rooted, it will provide a Redstone signal for 20 ticks.
 ### Bouncy
 Bounces the user back when right-clicking a block or when Activated. Bounces the user away from the damage source when taking damage. Bounces the target back when dealing damage. Bounces the user upwards instead of taking fall damage worn on feet.
 ### Sticky
@@ -82,7 +82,7 @@ Allows the item to brush off blocks and mobs as if it were a Brush when used or 
 ### Scoping
 Zooms the player's camera in while crouching and held.
 ### Throwable
-Allows the item to be thrown as a projectile when used or dispensed.
+Allows the item to be thrown as a projectile when used or dispensed. Thrown items break or consume 10 points of durability when they hit a block or an entity.
 ### Wayfinding
 Rotates the item to point towards the user's spawn point, the exit portal in The End, or the place the user entered the dimension from. The item can be right-clicked on a Lodestone or Player to have it point in their direction.
 ### Headwear
@@ -164,7 +164,7 @@ Pulls targets towards the user when attacking or Activated.
 ### Spiking
 Pushes targets downwards when attacking or Activated.
 ### Sharp
-Increases the item's Attack Damage by 20%.
+Increases the item's Attack Damage by 30%.
 ### Weak
 Attacks deal 50% less damage while held. Armor is reduced by 1 point when worn. Damage received is increased by 20% when worn. 
 ### Dense
@@ -172,7 +172,7 @@ Increases the item's Attack Damage proportionally to the user's fall time, simil
 ### Gambling
 Attacks have a random chance of dealing double damage, normal damage, or damaging the user instead.
 ### Arcane
-Attacks deal indirect magic damage instead of melee damage, making them bypass armor.
+Attacks deal indirect magic damage instead of melee damage, making them bypass armor. Increases the item's Enchantability value by 18.
 ### Resized
 Visually changes the item's size according to the property's Size value. Increases the item's Attack Damage, but proportionally reduces its Attack Speed according to the property's Size value.
 
@@ -190,9 +190,9 @@ Prevents the user from taking fire damage, consuming one point off of the proper
 ### Fire Resistant
 Prevents the dropped item from being destroyed by fire or lava damage. reduces the user's time on fire by 1 second every 0.5 seconds when worn.
 ### Blast Resistant
-Reduces damage taken from explosions by 50% when worn.
+Reduces damage taken from explosions by 50% when worn or used.
 ### Insulated
-Reduces damage taken from Electric attacks by 25% when worn.
+Reduces damage taken from Electric attacks by 25% when worn or used.
 ### Warding
 Reduces all incoming damage by 15% when worn or used.
 ### Eternal
@@ -209,7 +209,7 @@ Lowers the volume of most sounds the user emits by 25% for each armor piece with
 ### Soulbind
 Can be used to create multiple other properties. Has a random chance of removing itself while in the player's inventory, with an even smaller chance of damaging the player when doing so.
 ### Loyal
-The item starts following the thrower around when dropped. Arrows return to the user after hitting the ground.
+The item starts following the thrower around when dropped. Projectiles bounce back and return to the user after hitting a block or an entity.
 ### Vengeful
 Deals 85% more damage to the entity that last attacked the user while holding the weapon. Deals 35% less damage to every other target.
 ### Vampiric
@@ -253,9 +253,9 @@ Attacks spread Seeded onto the target's armor when held. Chickens become hostile
 ### Conductive
 Deals Area of Effect Electric damage when hit by an Electric attack while worn or equipped.
 ### Clueless?
-Resets the item's Property data on pickup, consuming the property in the process. Does not Affect Tinted or Resized.
+Resets any additional data other Properties might store on pick up (such as Pristine durability or Wayfinding target), consuming the property in the process. Does not Affect Tinted or Resized.
 ### Wise
-Doubles experience yields from blocks and entities.
+Doubles experience yields from blocks and entities. Increases the item's Enchantability value by 5.
 ### Experienced
 has a 30% chance of granting the user experience when the item takes damage. Drops experience proportional to a portion of the item's remaining durability when destroyed.
 ### Ender
@@ -308,7 +308,7 @@ Obfuscates the item's tooltip.
 ### Concealed
 Prevents the item from rendering outside of the GUI. Does not count towards the Property Limit.
 ### Disguised
-Mimics the appearance of any other item. To set a disguise you must shift right-click the item while holding the item you want to mimic in the offhand. Does not count towards the Property Limit.
+Mimics the appearance of any other item. To set a disguise you must shift right-click the item while holding the item you want to mimic in the offhand, or stack the item you want to mimic onto the Disguised item. Does not count towards the Property Limit.
 ### Seethrough
 Makes the item transparent. Does not count towards the Property Limit.
 ### Tinted
@@ -324,3 +324,28 @@ Prevents an item from triggering Property Interactions.
 Increases the item's Property Limit by 1. Does not count towards the Property Limit.
 ### Quantum Bind
 Prevents the item from leaving the slot it's in. Prevents the item from being dropped by the player.
+
+### Dexterous
+Negates the movement speed penalty from using items while worn or held.
+### Flimsy
+Prevents the user from breaking blocks while held.
+### Malleable
+Turns the item into Unshaped Clay after it's been destroyed. Unshaped Clay can then be restored into the original item by combining it with Clay or smelting it in a Furnace.
+### Hardened
+Halves the amount of durability consumed by the item, or has a 10% chance not to consume any durability if the amount consumed is 1. Allows projectiles to break brittle blocks (such as Ice, Glass, and Decorated Pots) on impact.
+### Cracked
+Grants a 40% chance to double the durability consumed. Breaks or consumes 1 point of durability when activated.
+### Compact
+Increases the item's max stack size by x4, with a limit of 96. Does not work with non-stackable items.
+### Hearty
+Increases the user's max health by 2 hearts when worn. Gives the user Health Boost II for 8 minutes when eaten. Gives the target Health Boost II for 20 seconds when Activated.
+### Magic Resistant
+Reduces the damage dealt by magic attacks by 15% when worn or used.
+### Allergic
+Triggers Activation effects when the user receives a Potion Effect they don't currently have.
+### Hydrophobic
+Triggers Activation effects when the user, dropped item, or projectile first enters water.
+### Armor Pulse
+Reduces damage taken by 1 point and triggers Activation effects when receiving damage while worn or used if the attack doesn't bypass armor and originates from an entity within interaction distance.
+### Launching
+Launches the target upwards when Activated, consuming 20 durability points or destroying the item in the process. The strength of the launch is doubled if the item is Rooted to the ground.
